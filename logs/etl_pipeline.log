@@ -2198,3 +2198,173 @@
 2026-06-03 10:07:47,063 [INFO]    CSV  → data/ipl_clean_data.csv
 2026-06-03 10:07:47,063 [INFO]    DB   → database/ipl_data.db
 2026-06-03 10:07:47,064 [INFO] =======================================================
+2026-06-05 11:55:28,193 [INFO] =======================================================
+2026-06-05 11:55:28,194 [INFO]    🏏  IPL ETL PIPELINE STARTED
+2026-06-05 11:55:28,194 [INFO]    Source: SAMPLE
+2026-06-05 11:55:28,194 [INFO] =======================================================
+2026-06-05 11:55:28,194 [INFO] 🧪 [EXTRACT] Generating sample IPL data...
+2026-06-05 11:55:28,205 [INFO]    ✅ Sample data created: 500 rows, 20 cols.
+2026-06-05 11:55:28,205 [INFO]    Raw data shape: (500, 20)
+2026-06-05 11:55:28,205 [INFO] 🔄 [TRANSFORM] Starting transformation pipeline...
+2026-06-05 11:55:28,206 [INFO]    ✔ Schema OK — 20 columns present.
+2026-06-05 11:55:28,210 [INFO]    ↳ Null fill [team2_score] with median=170.0
+2026-06-05 11:55:28,214 [INFO]    ✔ Nulls handled: 20 → 20
+2026-06-05 11:55:28,216 [INFO]    ✔ Data types fixed.
+2026-06-05 11:55:28,217 [INFO]    ✔ Duplicates removed: 0
+2026-06-05 11:55:28,218 [INFO]    ✔ Invalid score rows dropped: 0
+2026-06-05 11:55:28,219 [INFO]    🔧 Feature Engineering...
+2026-06-05 11:55:28,223 [INFO]    ✅ New features: strike_rate, economy_rate, score_diff, toss_advantage, is_high_score, total_boundaries
+2026-06-05 11:55:28,223 [INFO]    📋 Transform Report:
+2026-06-05 11:55:28,223 [INFO]       nulls_fixed: 0
+2026-06-05 11:55:28,223 [INFO]       duplicates_removed: 0
+2026-06-05 11:55:28,224 [INFO]       invalid_rows_dropped: 0
+2026-06-05 11:55:28,224 [INFO]    ✅ Transformation complete: 500 rows.
+2026-06-05 11:55:28,237 [INFO] 💾 [LOAD] CSV saved → data/ipl_clean_data.csv  (500 rows)
+2026-06-05 11:55:28,237 [INFO] 🗄️  [LOAD] Loading into SQLite → database/ipl_data.db
+2026-06-05 11:55:28,257 [INFO]    ✔ Table 'matches' loaded: 500 rows
+2026-06-05 11:55:28,279 [INFO]    ✔ Table 'players' loaded: 500 rows
+2026-06-05 11:55:28,280 [INFO]    ✅ SQLite tables created: ['matches', 'players']
+2026-06-05 11:55:28,281 [INFO] 
+==================================================
+2026-06-05 11:55:28,281 [INFO] 📊 FINAL LOADED DATA SUMMARY
+2026-06-05 11:55:28,281 [INFO] ==================================================
+2026-06-05 11:55:28,281 [INFO]    Total Rows     : 500
+2026-06-05 11:55:28,282 [INFO]    Total Columns  : 26
+2026-06-05 11:55:28,283 [INFO]    Seasons        : [np.int64(2015), np.int64(2016), np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]
+2026-06-05 11:55:28,284 [INFO]    Teams          : 10
+2026-06-05 11:55:28,285 [INFO]    Null Values    : 0
+2026-06-05 11:55:28,286 [INFO] ==================================================
+2026-06-05 11:55:28,286 [INFO] 
+✅ ETL Pipeline completed in 0s
+2026-06-05 11:55:28,286 [INFO]    CSV  → data/ipl_clean_data.csv
+2026-06-05 11:55:28,287 [INFO]    DB   → database/ipl_data.db
+2026-06-05 11:55:28,287 [INFO] =======================================================
+2026-06-05 11:55:28,287 [INFO] 
+🔍 Running Sample SQL Queries on IPL DB...
+2026-06-05 11:57:41,659 [INFO] =======================================================
+2026-06-05 11:57:41,661 [INFO]    🏏  IPL ETL PIPELINE STARTED
+2026-06-05 11:57:41,661 [INFO]    Source: SAMPLE
+2026-06-05 11:57:41,662 [INFO] =======================================================
+2026-06-05 11:57:41,663 [INFO] 🧪 [EXTRACT] Generating sample IPL data...
+2026-06-05 11:57:41,705 [INFO]    ✅ Sample data created: 500 rows, 20 cols.
+2026-06-05 11:57:41,706 [INFO]    Raw data shape: (500, 20)
+2026-06-05 11:57:41,708 [INFO] 🔄 [TRANSFORM] Starting transformation pipeline...
+2026-06-05 11:57:41,710 [INFO]    ✔ Schema OK — 20 columns present.
+2026-06-05 11:57:41,721 [INFO]    ↳ Null fill [team2_score] with median=170.0
+2026-06-05 11:57:41,735 [INFO]    ✔ Nulls handled: 20 → 20
+2026-06-05 11:57:41,741 [INFO]    ✔ Data types fixed.
+2026-06-05 11:57:41,744 [INFO]    ✔ Duplicates removed: 0
+2026-06-05 11:57:41,747 [INFO]    ✔ Invalid score rows dropped: 0
+2026-06-05 11:57:41,751 [INFO]    🔧 Feature Engineering...
+2026-06-05 11:57:41,761 [INFO]    ✅ New features: strike_rate, economy_rate, score_diff, toss_advantage, is_high_score, total_boundaries
+2026-06-05 11:57:41,762 [INFO]    📋 Transform Report:
+2026-06-05 11:57:41,762 [INFO]       nulls_fixed: 0
+2026-06-05 11:57:41,763 [INFO]       duplicates_removed: 0
+2026-06-05 11:57:41,763 [INFO]       invalid_rows_dropped: 0
+2026-06-05 11:57:41,764 [INFO]    ✅ Transformation complete: 500 rows.
+2026-06-05 11:57:41,792 [INFO] 💾 [LOAD] CSV saved → data/ipl_clean_data.csv  (500 rows)
+2026-06-05 11:57:41,793 [INFO] 🗄️  [LOAD] Loading into SQLite → database/ipl_data.db
+2026-06-05 11:57:41,862 [INFO]    ✔ Table 'matches' loaded: 500 rows
+2026-06-05 11:57:41,923 [INFO]    ✔ Table 'players' loaded: 500 rows
+2026-06-05 11:57:41,925 [INFO]    ✅ SQLite tables created: ['matches', 'players']
+2026-06-05 11:57:41,926 [INFO] 
+==================================================
+2026-06-05 11:57:41,926 [INFO] 📊 FINAL LOADED DATA SUMMARY
+2026-06-05 11:57:41,927 [INFO] ==================================================
+2026-06-05 11:57:41,927 [INFO]    Total Rows     : 500
+2026-06-05 11:57:41,928 [INFO]    Total Columns  : 26
+2026-06-05 11:57:41,929 [INFO]    Seasons        : [np.int64(2015), np.int64(2016), np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]
+2026-06-05 11:57:41,931 [INFO]    Teams          : 10
+2026-06-05 11:57:41,935 [INFO]    Null Values    : 0
+2026-06-05 11:57:41,936 [INFO] ==================================================
+2026-06-05 11:57:41,936 [INFO] 
+✅ ETL Pipeline completed in 0s
+2026-06-05 11:57:41,937 [INFO]    CSV  → data/ipl_clean_data.csv
+2026-06-05 11:57:41,937 [INFO]    DB   → database/ipl_data.db
+2026-06-05 11:57:41,938 [INFO] =======================================================
+2026-06-05 13:04:02,490 [INFO] =======================================================
+2026-06-05 13:04:02,490 [INFO]    🏏  IPL ETL PIPELINE STARTED
+2026-06-05 13:04:02,491 [INFO]    Source: SAMPLE
+2026-06-05 13:04:02,491 [INFO] =======================================================
+2026-06-05 13:04:02,491 [INFO] 🧪 [EXTRACT] Generating sample IPL data...
+2026-06-05 13:04:02,515 [INFO]    ✅ Sample data created: 500 rows, 20 cols.
+2026-06-05 13:04:02,515 [INFO]    Raw data shape: (500, 20)
+2026-06-05 13:04:02,515 [INFO] 🔄 [TRANSFORM] Starting transformation pipeline...
+2026-06-05 13:04:02,520 [INFO]    ✔ Schema OK — 20 columns present.
+2026-06-05 13:04:02,537 [INFO]    ↳ Null fill [team2_score] with median=170.0
+2026-06-05 13:04:02,544 [INFO]    ✔ Nulls handled: 20 → 20
+2026-06-05 13:04:02,547 [INFO]    ✔ Data types fixed.
+2026-06-05 13:04:02,556 [INFO]    ✔ Duplicates removed: 0
+2026-06-05 13:04:02,558 [INFO]    ✔ Invalid score rows dropped: 0
+2026-06-05 13:04:02,564 [INFO]    🔧 Feature Engineering...
+2026-06-05 13:04:02,573 [INFO]    ✅ New features: strike_rate, economy_rate, score_diff, toss_advantage, is_high_score, total_boundaries
+2026-06-05 13:04:02,574 [INFO]    📋 Transform Report:
+2026-06-05 13:04:02,575 [INFO]       nulls_fixed: 0
+2026-06-05 13:04:02,575 [INFO]       duplicates_removed: 0
+2026-06-05 13:04:02,575 [INFO]       invalid_rows_dropped: 0
+2026-06-05 13:04:02,576 [INFO]    ✅ Transformation complete: 500 rows.
+2026-06-05 13:04:02,584 [INFO] 💾 [LOAD] CSV saved → data/ipl_clean_data.csv  (500 rows)
+2026-06-05 13:04:02,585 [INFO] 🗄️  [LOAD] Loading into SQLite → database/ipl_data.db
+2026-06-05 13:04:02,617 [INFO]    ✔ Table 'matches' loaded: 500 rows
+2026-06-05 13:04:02,634 [INFO]    ✔ Table 'players' loaded: 500 rows
+2026-06-05 13:04:02,635 [INFO]    ✅ SQLite tables created: ['matches', 'players']
+2026-06-05 13:04:02,636 [INFO] 
+==================================================
+2026-06-05 13:04:02,636 [INFO] 📊 FINAL LOADED DATA SUMMARY
+2026-06-05 13:04:02,636 [INFO] ==================================================
+2026-06-05 13:04:02,636 [INFO]    Total Rows     : 500
+2026-06-05 13:04:02,636 [INFO]    Total Columns  : 26
+2026-06-05 13:04:02,638 [INFO]    Seasons        : [np.int64(2015), np.int64(2016), np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]
+2026-06-05 13:04:02,639 [INFO]    Teams          : 10
+2026-06-05 13:04:02,641 [INFO]    Null Values    : 0
+2026-06-05 13:04:02,641 [INFO] ==================================================
+2026-06-05 13:04:02,642 [INFO] 
+✅ ETL Pipeline completed in 0s
+2026-06-05 13:04:02,642 [INFO]    CSV  → data/ipl_clean_data.csv
+2026-06-05 13:04:02,642 [INFO]    DB   → database/ipl_data.db
+2026-06-05 13:04:02,642 [INFO] =======================================================
+2026-06-05 13:04:02,643 [INFO] 
+🔍 Running Sample SQL Queries on IPL DB...
+2026-06-19 15:31:58,071 [INFO] =======================================================
+2026-06-19 15:31:58,072 [INFO]    🏏  IPL ETL PIPELINE STARTED
+2026-06-19 15:31:58,073 [INFO]    Source: SAMPLE
+2026-06-19 15:31:58,073 [INFO] =======================================================
+2026-06-19 15:31:58,073 [INFO] 🧪 [EXTRACT] Generating sample IPL data...
+2026-06-19 15:31:58,087 [INFO]    ✅ Sample data created: 500 rows, 20 cols.
+2026-06-19 15:31:58,088 [INFO]    Raw data shape: (500, 20)
+2026-06-19 15:31:58,088 [INFO] 🔄 [TRANSFORM] Starting transformation pipeline...
+2026-06-19 15:31:58,089 [INFO]    ✔ Schema OK — 20 columns present.
+2026-06-19 15:31:58,093 [INFO]    ↳ Null fill [team2_score] with median=170.0
+2026-06-19 15:31:58,098 [INFO]    ✔ Nulls handled: 20 → 20
+2026-06-19 15:31:58,100 [INFO]    ✔ Data types fixed.
+2026-06-19 15:31:58,102 [INFO]    ✔ Duplicates removed: 0
+2026-06-19 15:31:58,104 [INFO]    ✔ Invalid score rows dropped: 0
+2026-06-19 15:31:58,107 [INFO]    🔧 Feature Engineering...
+2026-06-19 15:31:58,113 [INFO]    ✅ New features: strike_rate, economy_rate, score_diff, toss_advantage, is_high_score, total_boundaries
+2026-06-19 15:31:58,113 [INFO]    📋 Transform Report:
+2026-06-19 15:31:58,114 [INFO]       nulls_fixed: 0
+2026-06-19 15:31:58,114 [INFO]       duplicates_removed: 0
+2026-06-19 15:31:58,114 [INFO]       invalid_rows_dropped: 0
+2026-06-19 15:31:58,114 [INFO]    ✅ Transformation complete: 500 rows.
+2026-06-19 15:31:58,121 [INFO] 💾 [LOAD] CSV saved → data/ipl_clean_data.csv  (500 rows)
+2026-06-19 15:31:58,122 [INFO] 🗄️  [LOAD] Loading into SQLite → database/ipl_data.db
+2026-06-19 15:31:58,143 [INFO]    ✔ Table 'matches' loaded: 500 rows
+2026-06-19 15:31:58,166 [INFO]    ✔ Table 'players' loaded: 500 rows
+2026-06-19 15:31:58,166 [INFO]    ✅ SQLite tables created: ['matches', 'players']
+2026-06-19 15:31:58,167 [INFO] 
+==================================================
+2026-06-19 15:31:58,167 [INFO] 📊 FINAL LOADED DATA SUMMARY
+2026-06-19 15:31:58,167 [INFO] ==================================================
+2026-06-19 15:31:58,167 [INFO]    Total Rows     : 500
+2026-06-19 15:31:58,168 [INFO]    Total Columns  : 26
+2026-06-19 15:31:58,168 [INFO]    Seasons        : [np.int64(2015), np.int64(2016), np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]
+2026-06-19 15:31:58,169 [INFO]    Teams          : 10
+2026-06-19 15:31:58,171 [INFO]    Null Values    : 0
+2026-06-19 15:31:58,171 [INFO] ==================================================
+2026-06-19 15:31:58,171 [INFO] 
+✅ ETL Pipeline completed in 0s
+2026-06-19 15:31:58,171 [INFO]    CSV  → data/ipl_clean_data.csv
+2026-06-19 15:31:58,171 [INFO]    DB   → database/ipl_data.db
+2026-06-19 15:31:58,172 [INFO] =======================================================
+2026-06-19 15:31:58,172 [INFO] 
+🔍 Running Sample SQL Queries on IPL DB...
